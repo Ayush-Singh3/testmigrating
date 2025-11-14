@@ -1,0 +1,13 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: testmigrating
+  description: A software component for managing migration tests within the Ayush-Singh3 organization.
+  annotations:
+    github.com/project-slug: Ayush-Singh3/testmigrating
+    jira/project-key: SCRUM
+    jira/label: backstage-component:testmigrating
+spec:
+  type: application
+  owner: ICS
+  lifecycle: experimental
